@@ -1,0 +1,160 @@
+╔══════════════════════════════════════════════════════════════╗
+║                                                              ║
+║        CONSULTORIA ARQUITETÔNICA - INÍCIO RÁPIDO            ║
+║                                                              ║
+╚══════════════════════════════════════════════════════════════╝
+
+🚀 OPÇÃO 1: AUTOMÁTICO (RECOMENDADO)
+═════════════════════════════════════════
+
+Dê duplo clique no arquivo: start.bat
+
+Pronto! O servidor será iniciado automaticamente.
+
+
+📝 OPÇÃO 2: MANUAL
+═════════════════════════════════════════
+
+1. Abra o PowerShell nesta pasta
+
+2. Execute:
+   npm install
+
+3. Aguarde a instalação (2-5 minutos)
+
+4. Execute:
+   npm run dev
+
+5. Abra o navegador em:
+   http://localhost:5173/
+
+
+✅ CHECKLIST PÓS-INSTALAÇÃO
+═════════════════════════════════════════
+
+□ Site abre no navegador?
+□ Menu hambúrguer funciona?
+□ Navegação entre páginas funciona?
+□ Formulário de orçamento abre?
+□ PDF é gerado ao finalizar?
+
+
+📚 DOCUMENTAÇÃO
+═════════════════════════════════════════
+
+README.md           - Visão geral do projeto
+INSTALACAO.md       - Guia detalhado de instalação
+CUSTOMIZACAO.md     - Como personalizar textos e cores
+FUNCIONALIDADES.md  - Lista completa de funcionalidades
+RESUMO_PROJETO.md   - Resumo executivo
+
+
+🎨 PERSONALIZE SEU SITE
+═════════════════════════════════════════
+
+Antes de colocar no ar, personalize:
+
+1. Logo do arquiteto
+   📁 src/components/HamburgerMenu.jsx (linha 55)
+
+2. Textos da Home
+   📁 src/pages/Home.jsx
+
+3. Projetos do Portfólio
+   📁 src/pages/Portfolio.jsx (linha 7)
+
+4. Informações de Contato
+   📁 src/pages/Contact.jsx (linha 8)
+
+5. Adicionar imagens reais
+   📁 Crie: public/images/
+   📁 Adicione suas fotos
+
+
+🌐 FAZER DEPLOY
+═════════════════════════════════════════
+
+Opção 1 - Vercel (Grátis):
+  npm install -g vercel
+  vercel
+
+Opção 2 - Netlify (Grátis):
+  npm run build
+  Arraste a pasta 'dist' em netlify.com/drop
+
+
+🆘 PROBLEMAS?
+═════════════════════════════════════════
+
+1. Leia INSTALACAO.md (seção de troubleshooting)
+2. Verifique se Node.js está instalado: node --version
+3. Delete node_modules e execute npm install novamente
+
+
+📞 FUNCIONALIDADES PRINCIPAIS
+═════════════════════════════════════════
+
+✅ Menu hambúrguer animado
+✅ 5 páginas (Home, Portfólio, Contato, Orçamento, Formulário)
+✅ Formulário multi-etapa inteligente
+   → Comercial (completo)
+   → Reformas (completo) 🆕
+   → Cenografia (em breve)
+✅ Validação de e-mail e telefone
+✅ Formatação automática de telefone
+✅ Geração de PDF profissional
+✅ Design 100% responsivo
+✅ Animações suaves
+
+
+💻 COMANDOS ÚTEIS
+═════════════════════════════════════════
+
+Desenvolvimento:    npm run dev
+Build produção:     npm run build
+Preview build:      npm run preview
+Instalar deps:      npm install
+
+
+🎯 ARQUIVOS IMPORTANTES
+═════════════════════════════════════════
+
+src/
+  components/     → Componentes reutilizáveis
+  pages/          → Páginas do site
+  utils/          → Funções auxiliares (PDF)
+  App.jsx         → Rotas principais
+  main.jsx        → Ponto de entrada
+
+public/           → Arquivos estáticos (adicione imagens aqui)
+
+tailwind.config.js → Cores e estilos
+
+
+🎓 TECNOLOGIAS
+═════════════════════════════════════════
+
+React 18          → Framework principal
+Vite 5            → Build tool rápido
+TailwindCSS 3     → Estilização moderna
+Framer Motion     → Animações suaves
+Lucide React      → Ícones bonitos
+jsPDF             → Geração de PDF
+
+
+📌 DICAS
+═════════════════════════════════════════
+
+• Use o menu hambúrguer para navegar
+• O formulário completo está em "Comercial"
+• O PDF é baixado automaticamente ao enviar
+• Todo o código está comentado e organizado
+• Leia CUSTOMIZACAO.md antes de modificar
+
+
+═════════════════════════════════════════════════════════════
+
+Desenvolvido com ❤️ usando React e TailwindCSS
+Para mais informações, consulte README.md
+
+═════════════════════════════════════════════════════════════
